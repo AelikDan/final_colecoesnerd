@@ -40,7 +40,7 @@ lib/
 ├── view/
 │   ├── home_screen.dart          # Tela principal — lista de coleções
 │   └── colecao_screen.dart       # Tela de detalhes — itens da coleção
-|   └── login_screen.dart         # Tela de escolha entre login/Cadastro (Ambas ações em uma tela só)
+|   └── login_screen.dart         # Tela de escolha
 └── main.dart                     # Ponto de entrada e configuração dos Providers
 ```
 
@@ -159,6 +159,12 @@ classDiagram
         +toMap() Map
         +fromMap(Map) Item
         +copyWith() Item
+    }
+
+    class Usuarios{
+        +int id
+        +String usuario
+        +String senha
     }
 
     Colecao "1" --> "0..*" Item : possui
